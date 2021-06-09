@@ -1,5 +1,12 @@
 # Detailed System Design
-This page includes the following content
-1. Header Format
-2.
-3.
+This page includes the following content:
+1. The way of data exchange between Matlab and Labview
+2. The format of the data
+
+
+***
+## 1. The way of data exchange between Matlab and Labview
+
+
+***
+## 2. The format of the data
