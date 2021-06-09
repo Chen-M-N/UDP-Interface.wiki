@@ -35,4 +35,4 @@ Step 2: use type cast to get bytes
 Step 3: use function "UDP Write Binary" to send data
 
 Example:  
-![](https://github.com/Chen-M-N/UDP-Interface/upload/wiki)
+![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Labview%20send%20data.PNG)
