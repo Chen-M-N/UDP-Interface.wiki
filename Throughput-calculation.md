@@ -20,5 +20,6 @@ The following is the steps to calculate throughput in Labview.
 
 **Thirdly**: This function is used to show the Throughput versus Time diagram.  
 
-<align=center>
-![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Throughdiagramm.PNG)
+<div align=center>
+<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/System%20overview.png" width="900" height="305"> 
+</div>
