@@ -11,8 +11,11 @@ This page will introduce the following content:
 ![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/basic%20data%20flow.PNG)
 
 ##  2. The structure of data packets  
-
-<div align=center>
-<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/The%20structure%20of%20data%20packets.PNG" width="900" height="155"> 
+### Design considerations:
+> * Header ID=2: The Header ID is added so that Labview can identify whether it is a data packet or a command packet.  
+> * Total number of data packets: Sometimes too much data needs to be transferred, so multiple data packets are needed to transmit data. And Labview needs to know when the data transfer is complete.
+> * Data payload size: 
+> * Data payload size: 
+<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/The%20structure%20of%20data%20packets.PNG" width="900" height="125"> 
 </div>
 
