@@ -1,12 +1,12 @@
-# The structure of UDP transmitted packets
+# System and packet structure
 This page will introduce the following content:  
-1. The basic data flow of this system  
+1. The basic structure of this system  
 2. The structure of data packets  
 3. The structure of command packets  
 
 **Note that** although UDP already has its own header, it's still necessary to design a new header to meet the needs of specific scenarios.
-##  1. The basic data flow of this system (current version)  
-The following steps will show the data flow:  
+##  1. The basic structure of this system (current version)  
+The following steps will show the data flow to make the design ideas easier to understand:  
 > Step 1. The data and command sent to Labview Host Receiver, the header ID and header content will be removed after the header information is read.   
 > Step 2. The TX, RX command and simulation parameters will be sent to FPGA Registers to control TX and RX.  
 > Step 3. Write data to FIFO (From Host to Target).  
