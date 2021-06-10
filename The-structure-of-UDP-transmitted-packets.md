@@ -9,3 +9,5 @@ This page will introduce the following content:
 
 
 ![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/basic%20data%20flow.PNG)
+
+##  2. The structure of data packets  
