@@ -12,4 +12,7 @@ This page will introduce the following content:
 
 ##  2. The structure of data packets  
 
-![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/The%20structure%20of%20data%20packets.PNG)
+<div align=center>
+<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/The%20structure%20of%20data%20packets.PNG" width="900" height="205"> 
+</div>
+
