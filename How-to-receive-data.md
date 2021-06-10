@@ -38,10 +38,11 @@ for i in range(sim.UDP_data_packet_size):
 The above example shows how to scan bytes in UDP packets and convert them into numbers。
 
 ### 3. Receive data with Labview:
-The process of sending data in Labview is similar to the process in Matlab.
-Step 1: reinterpret data to single precision
-Step 2: use type cast to get bytes
-Step 3: use function "UDP Write Binary" to send data
+The process of sending data in Labview is similar to the process in Python.  
+
+Step 1: use "UDP Read Binary" function to receive bytes, the output is 8 unsigned bit integer and each integer represents a byte.  
+Step 2: in the for-loop, every four bytes will be combined into a single precision number through function "typecast".  
+Step 3: in the while loop, the numbers will be stored continuously, until all the bytes are scanned.  
 
 Example:  
 ![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Labview%20UDP%20receive%20data.PNG)
