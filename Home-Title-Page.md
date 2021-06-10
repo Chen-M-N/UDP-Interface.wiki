@@ -11,5 +11,5 @@ Introduction:
 
 System Overview:
 <div align=center>
-<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/System%20overview.png" width="880" height="305"> 
+<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/System%20overview.png" width="900" height="305"> 
 </div>
