@@ -4,7 +4,7 @@
 
 [3. How to receive data](https://github.com/Chen-M-N/UDP-Interface/wiki/How-to-receive-data)
 
-[4. The structure of system and packet](https://github.com/Chen-M-N/UDP-Interface/wiki/The-structure-system-and-packet)
+[4. System and packet structure](https://github.com/Chen-M-N/UDP-Interface/wiki/The-structure-system-and-packet)
 
 
     
