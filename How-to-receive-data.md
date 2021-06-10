@@ -21,19 +21,22 @@ Example:
 received_data=swapbytes(typecast(uint8(fread(obj.UDP)),'single'));
 ```
 ### 2. Receive data with Python:
-The process of sending data in python will be a bit more complicated. Here shows the steps to send data in Python.  
 
-Step 1: use "np.single" function to convert data type into single precision.  
-Step 2: use "bytearray" function to get the byte form  of data.  
-Step 3: reverse the byte order to get correct order.  
-Step 4: use "socket.sendto" to send data to Labview.  
+The following shows the steps of receiving data in Python:  
+
+Step 1: use "socket.recev()" function to read bytes.  
+Step 2: use "struct.unpack('>f',bytes)" to convert every four bytes into a number.  
 
 Example:  
 ``` Python
-databyte=bytearray(np.single(data))
-databyte.reverse()
-socket.sendto(databyte,LabviewAddress)
+bytes=server.recv(4096)
+for i in range(sim.UDP_data_packet_size):
+     four_byte=byte[i*4:i*4+4]
+     [y]=struct.unpack('>f',four_byte)
+     self.received_data.append(y)
 ```
+The above example shows how to scan bytes in UDP packets and convert them into numbers。
+
 ### 3. Receive data with Labview:
 The process of sending data in Labview is similar to the process in Matlab.
 Step 1: reinterpret data to single precision
