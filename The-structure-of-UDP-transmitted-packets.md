@@ -21,7 +21,7 @@ This page will introduce the following content:
 
 ##  3. The structure of command packets  
 ### Design considerations:
-> * The design considerations are similar to the structures of data packets.
+> * The design considerations are similar to the structure of data packets.
 <img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/The%20structure%20of%20command%20packets.PNG" width="900" height="225"> 
 </div>
 
