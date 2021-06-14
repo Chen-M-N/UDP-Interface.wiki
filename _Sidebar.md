@@ -10,7 +10,7 @@
 
 ### [5. System and packet structure](https://github.com/Chen-M-N/UDP-Interface/wiki/System-and-packet-structure)
 
-### [6. Introduction of Labview interface](https://github.com/Chen-M-N/UDP-Interface/wiki/Introduction-of-Labview-Interface)
-
+### [6. Introduction of Labview diagram](https://github.com/Chen-M-N/UDP-Interface/wiki/Introduction-of-Labview-Interface)  
+[6.1 Introduction of Labview Interface](https://github.com/Chen-M-N/UDP-Interface/wiki/Introduction-of-Labview-Interface)
 
     
