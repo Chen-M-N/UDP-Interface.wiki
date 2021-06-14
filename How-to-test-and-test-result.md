@@ -54,5 +54,5 @@ The screenshot below shows the test results, Matlab will receive two kinds of in
 
 Python's test process is similar to Matlab.
 <div align=center>
-<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Matlab%20Result.png" width="500" height="700"> 
+<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Python%20test%20result.png" width="1200" height="700"> 
 <\div>  
