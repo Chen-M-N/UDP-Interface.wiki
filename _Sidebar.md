@@ -1,14 +1,17 @@
 ### [1. Home Title Page](https://github.com/Chen-M-N/UDP-Interface/wiki/Home-Title-Page#labview-interface-design-documentation)
 
 ### [2. How to use this interface](https://github.com/Chen-M-N/UDP-Interface/wiki/Home-Title-Page#labview-interface-design-documentation)
+    
+[2.1 Set parameters](https://github.com/Chen-M-N/UDP-Interface/wiki/How-to-set-test-parameters)
 
-### [2. How to send data](https://github.com/Chen-M-N/UDP-Interface/wiki/How-to-send-data)
 
-### [3. How to receive data](https://github.com/Chen-M-N/UDP-Interface/wiki/How-to-receive-data)
+### [3. How to send data](https://github.com/Chen-M-N/UDP-Interface/wiki/How-to-send-data)
 
-### [4. System and packet structure](https://github.com/Chen-M-N/UDP-Interface/wiki/System-and-packet-structure)
+### [4. How to receive data](https://github.com/Chen-M-N/UDP-Interface/wiki/How-to-receive-data)
 
-### [5. Introduction of Labview interface](https://github.com/Chen-M-N/UDP-Interface/wiki/Introduction-of-Labview-Interface)
+### [5. System and packet structure](https://github.com/Chen-M-N/UDP-Interface/wiki/System-and-packet-structure)
+
+### [6. Introduction of Labview interface](https://github.com/Chen-M-N/UDP-Interface/wiki/Introduction-of-Labview-Interface)
 
 
     
