@@ -14,3 +14,4 @@
 [6.1 Introduction of Labview interface](https://github.com/Chen-M-N/UDP-Interface/wiki/Introduction-of-Labview-Interface)  
 [6.2 Labview diagram introduction](https://github.com/Chen-M-N/UDP-Interface/wiki/Labview-Diagram-Introduction)
     
+### [Throughput calculation](https://github.com/Chen-M-N/UDP-Interface/wiki/Throughput-calculation)
