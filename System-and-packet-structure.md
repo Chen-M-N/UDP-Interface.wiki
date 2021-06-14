@@ -18,6 +18,7 @@ The following steps will show the data flow to make the design ideas easier to u
 
 
 ##  2. The structure of command packets  
+I did't add ID before command payload size, because it is point to point network, and it works well now. Maybe the ID will be added in the future if it's necessary.
 ### Design considerations:
 > * The design considerations are similar to the structure of data packets.
 <div align=center>
@@ -25,7 +26,8 @@ The following steps will show the data flow to make the design ideas easier to u
 </div>
 
 
-##  3. The structure of data packets  
+##  3. The structure of data packets   
+
 ### Design considerations:
 > * Header ID=2: The Header ID is added so that Labview can identify whether it is a data packet or a command packet.  
 > * Total number of data packets: Sometimes too much data needs to be transferred, so multiple data packets are needed to transmit data. And Labview needs to know when the data transfer is complete.
