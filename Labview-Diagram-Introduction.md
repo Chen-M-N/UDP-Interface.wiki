@@ -7,3 +7,5 @@ Since the diagram of read data loop is a bit complex, here just introduce the fl
 ![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Read%20data%20loop.PNG)
 
 ## Write data loop
+
+![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Send%20data%20loop.PNG)
