@@ -2,5 +2,8 @@ In this project, Labview diagram can be divided into three parts, they are read 
 ## Read data loop
 Since the diagram of read data loop is a bit complex, here just introduce the flow chart.
 
-**Note that there is a counter in the Read data loop to count the received data packets, this is used to determine whether all the data packets have been received.**
+**Note that there is a counter in the Read data loop to count the received data packets, this is used to determine whether all the data packets have been received.**  
+
 ![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Read%20data%20loop.PNG)
+
+## Write data loop
