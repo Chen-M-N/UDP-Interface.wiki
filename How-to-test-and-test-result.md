@@ -41,4 +41,18 @@ disp('' );
 end
 obj = do_UDP_close(obj);
 ``` 
+The screenshot below shows the test results, Matlab will receive two kinds of information packets, the first is a data packet, and the second is a status packet, when the data packet is received, Matlab will print "New data packet received", when the status packet is received, Matlab will print "Waiting for new packets" and "The average throughput is...".  
+**If the data packet is still not received after receiving four status packets in a row, the data packet transmission is considered to be over.** After that, Matlab starts to print the final status and checks the data and prints relevant information. 
+<div align=center>
+<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Matlab%20Result.png" width="500" height="700"> 
+<\div>  
 
+<div align=left>
+<\div>
+
+## 3. Python test code and it's result
+
+Python's test process is similar to Matlab.
+<div align=center>
+<img src="https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Matlab%20Result.png" width="500" height="700"> 
+<\div>  
