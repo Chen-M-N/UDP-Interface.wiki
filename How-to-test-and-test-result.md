@@ -7,3 +7,4 @@ This page will introduce how to test the interface and test results.
 
 ***
 ### 1. Test flow chart
+![](https://github.com/Chen-M-N/UDP-Interface/blob/wiki/Test%20process%201.PNG)
